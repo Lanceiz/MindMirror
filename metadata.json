@@ -1,0 +1,8 @@
+{
+  "name": "MindMirror",
+  "description": "An AI-powered mental health reflection companion designed to help you navigate emotions with empathy and clarity.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
